@@ -2,7 +2,7 @@ import { generateIndustryInsights } from "../../../lib/inngest/functions";
 import { inngest } from "../../../lib/inngest/client";
 import { serve } from "inngest/next";
 
-// Create an API that serves zero functions
+// Expose Inngest background function handlers over Next.js API routes
 export const { GET, POST, PUT } = serve({
   client: inngest,
   functions: [generateIndustryInsights],

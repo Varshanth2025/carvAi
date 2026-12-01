@@ -94,19 +94,6 @@
   overflow: hidden;
 }
 
-/* .fancy-background::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-  background: radial-gradient(
-    circle at center,
-    rgba(0, 0, 0, 0) 40%,
-    rgba(0, 0, 0, 0.95) 100%
-  );
-} */
-
 .hero-image-wrapper {
   perspective: 1000px;
 }

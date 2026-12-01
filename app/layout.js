@@ -12,6 +12,7 @@ export const metadata = {
   description: "Crave or Craft your career with CarvAi",
 };
 
+/** Root layout wrapping the app in Clerk auth and dark-mode ThemeProvider */
 export default function RootLayout({ children }) {
   return (
     <ClerkProvider

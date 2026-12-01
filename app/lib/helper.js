@@ -1,3 +1,4 @@
+/** Serializes resume section entries (experience, education, projects) into markdown */
 export function entriesToMarkdown(entries, type) {
   if (!entries?.length) return "";
 

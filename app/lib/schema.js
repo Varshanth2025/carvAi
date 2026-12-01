@@ -1,5 +1,6 @@
 import { z } from "zod";
 
+// Validation schemas shared by onboarding, resume builder, and cover-letter forms
 export const onboardingSchema = z.object({
   industry: z.string({
     required_error: "Please select an industry",
