@@ -288,14 +288,6 @@ npm run postinstall     # Generate Prisma client (runs automatically)
 
 # Code Quality
 npm run lint            # Run ESLint
-
-# Testing
-npm run test            # Run all tests
-npm run test:watch      # Run tests in watch mode
-npm run test:unit       # Run unit tests
-npm run test:integration # Run integration tests
-npm run test:e2e        # Run E2E tests
-npm run test:coverage   # Generate coverage report
 ```
 
 ## 🔧 Configuration
