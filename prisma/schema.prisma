@@ -13,6 +13,7 @@ datasource db {
   url      = env("DATABASE_URL")
 }
 
+// Core user profile synced with Clerk auth (clerkUserId)
 model User{
 id                  String @id @default(uuid())
 clerkUserId         String @unique
@@ -36,6 +37,7 @@ coverletter Coverletter[]
 
 
 
+// Stores mock technical interview quiz scores and AI improvement tips
 model Assessment{
 
   id          String  @id @default(cuid())
@@ -52,6 +54,7 @@ model Assessment{
 }
 
 
+// One-to-one markdown resume document per user
 model Resume{
   id          String @id @default(cuid())
   userId      String @unique
@@ -63,6 +66,7 @@ model Resume{
   updatedAt   DateTime @updatedAt
 }
 
+// AI-tailored cover letters linked to target company and role
 model Coverletter{
 
   id          String @id @default(cuid())
