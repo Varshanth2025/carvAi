@@ -1,6 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
+  // Enable React Compiler optimizations for automatic memoization
   reactCompiler: true,
 };
 

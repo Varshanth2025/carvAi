@@ -9,6 +9,7 @@
     "allowJs": true,
     "skipLibCheck": true,
     "strict": false,
+    "forceConsistentCasingInFileNames": true,
     "noEmit": true,
     "incremental": true,
     "module": "esnext",
@@ -29,8 +30,9 @@
     ".next/dev/types/**/*.ts",
     "**/*.mts",
     "**/*.ts",
-    "**/*.tsx"
-, "app/(main)/onboarding/page.jsx"  ],
+    "**/*.tsx",
+    "app/(main)/onboarding/page.jsx"
+  ],
   "exclude": [
     "node_modules"
   ]

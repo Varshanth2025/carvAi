@@ -1,4 +1,7 @@
-/** @type {import('tailwindcss').Config} */
+/**
+ * Tailwind CSS v3 theme tokens and dark-mode configuration for CarvAi.
+ * @type {import('tailwindcss').Config}
+ */
 export default {
   darkMode: ["class"],
   content: [
