@@ -25,6 +25,11 @@ import {
 } from "./ui/dropdown-menu";
 import { checkUser } from "../lib/checkUser";
 
+/**
+ * Global sticky navigation bar.
+ * Ensures the signed-in Clerk user is provisioned in Postgres on render
+ * and exposes links to Dashboard, Resume Builder, Cover Letter, and Interview Prep.
+ */
 const Header = async () => {
   await checkUser();
 

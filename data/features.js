@@ -1,5 +1,6 @@
 import { BrainCircuit, Briefcase, LineChart, ScrollText } from "lucide-react";
 
+// Landing-page feature cards showcasing CarvAi's core AI workflows
 export const features = [
   {
     icon: <BrainCircuit className="w-10 h-10 mb-4 text-primary" />,

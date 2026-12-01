@@ -1,6 +1,10 @@
 import { useState } from "react";
 import { toast } from "sonner";
 
+/**
+ * Generic async action hook wrapping server-action calls with
+ * loading/error state and automatic toast error feedback.
+ */
 const useFetch = (cb) => {
   const [data, setData] = useState(undefined);
   const [loading, setLoading] = useState(null);
