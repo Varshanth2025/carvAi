@@ -3,6 +3,10 @@ import { success } from "zod";
 import { db } from "../lib/prisma";
 import { auth } from "@clerk/nextjs/server";
 import { generateAIInsights } from "./dashboard";
+/**
+ * Updates the user's career profile and generates initial industry insights
+ * if none exist yet for the selected industry.
+ */
 export async function updateUser(data) {
   const { userId } = await auth();
   if (!userId) throw new Error("unauthorized");
